@@ -1,0 +1,27 @@
+body{
+    background-color:aliceblue;
+}
+
+.container{
+    background-color: rgb(232, 237, 164);
+}
+.box{
+    border-width: 1px;
+    border-style: solid;
+    border-color:white;
+}
+.box-highlight{
+    color: blue;
+}
+.list-item{
+    color: green;
+}
+.box{
+    margin: 10px;
+}
+.box-highlight{
+    margin: 10px;
+}
+.span{
+    color:red;
+}

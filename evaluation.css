@@ -1,0 +1,20 @@
+body{
+background-color: rgb(188, 237, 234);
+}
+.highlight{
+color: blue;
+}
+strong,p{
+    font-weight: bold;
+}
+.special{
+    color:rgb(245, 25, 25);
+}
+.special{
+    border-width: 2px;
+    border-style:solid;
+    border-color: gray;
+}
+li#heading{
+    color:yellow;
+}
